@@ -1,0 +1,9 @@
+{
+  "package": "com.leiting.gamedev3.port",
+  "label": "游戏发展国",
+  "label.ch.lang": "游戏发展国",
+  "icon": "icon.png",
+  "iconsel": "icon.png",
+  "launch": "launch.sh",
+  "description": "游戏发展国 (Game Dev Story) 2.0.9 Chinese personal port"
+}

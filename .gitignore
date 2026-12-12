@@ -1,0 +1,7 @@
+release-assets/
+.release-stage/
+*.zip
+*.log
+run.log
+.DS_Store
+Thumbs.db

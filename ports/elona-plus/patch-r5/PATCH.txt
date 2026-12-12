@@ -1,0 +1,29 @@
+Elona Plus 2.335 Ports - v1/r4 -> r5 patch
+==========================================
+
+What this fixes
+---------------
+- ABXY/stick input now goes through SDL + PortMaster's controller mapping
+  instead of raw evdev button codes.  A missing "retrogame_joypad" entry in an
+  older local PortMaster database is added automatically in SDL mapping format.
+- The radial wheel and virtual keyboard use the same SDL gamepad mapping.
+- The game does not receive gamepad input while the overlay is open.
+- Start+Select (or Guide+Start) force-quit via gptokeyb (elona.gptk).
+- First-run terms dialog is disabled (title_dialog = 0).
+
+How to apply
+------------
+On the device:
+  sh apply.sh /storage/roms/ports/elona_plus
+
+Or copy these files over the installed elona_plus folder:
+  launch.sh
+  elona.gptk
+  lib/libSDL3.so, lib/libSDL3.so.0
+  lib/game_hooks.so
+  compat/wayland/lib/libSDL3.so, lib/libSDL3.so.0
+  mods/radial/native/radial.so
+
+Then remove plugins/radial so the new plugin is copied on next start.
+
+No need to reinstall the 239 MB full package.

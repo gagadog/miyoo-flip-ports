@@ -1,0 +1,10 @@
+[workspace]
+
+[package]
+name = "my355-bringup"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+sdl2 = "0.37"
+glow = "0.16"

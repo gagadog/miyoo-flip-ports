@@ -1,0 +1,11 @@
+{
+  "package": "net.kairosoft.android.gamedev3en",
+  "apk": "game.apk",
+  "version_code": 272,
+  "version_name": "2.7.2",
+  "min_sdk": 26,
+  "target_sdk": 34,
+  "source": "apk",
+  "unity_version": "2022.3.62f2",
+  "meta_data": {}
+}

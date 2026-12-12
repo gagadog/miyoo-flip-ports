@@ -1,0 +1,20 @@
+神秘岛 (Beastie Bay / Mujin) 2.3.7 中文版
+Miyoo Flip 原厂系统个人移植
+
+操作
+----
+A             Enter（确定）
+X             在光标位置点击（触摸）
+左摇杆        移动光标
+十字键        方向键
+B / Menu      返回
+Start+Select  强制退出（卡死时用）
+
+说明
+----
+- 中文界面 + 640×480 横屏全屏。
+- 游戏内字体已替换为 CJK 字体（发布包不含字体，请自备 OFL 字体），按钮/菜单中文可正常显示。
+- 已内置中文，无需联网下载语言包。
+- 存档和设置在 /mnt/sdcard/Android/data/net.kairosoft.android.mujin_en/files237/
+- 首次启动较慢，等加载完成。
+- 启动器：/mnt/sdcard/Roms/PM/Mujin237.sh

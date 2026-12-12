@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "name": "Elona Plus 2.335.zip",
+  "items": [
+    "Elona Plus 2.335.sh",
+    "elona_plus"
+  ],
+  "items_opt": null,
+  "attr": {
+    "title": "Elona Plus 2.335",
+    "desc": "Elona Plus 2.335 roguelike RPG, AArch64 Linux port.",
+    "inst": "Ready to run. Extract to your CFW's ports folder (or install with PortMaster).",
+    "genres": [
+      "rpg",
+      "roguelike"
+    ],
+    "porter": [
+      "Elona Plus community port"
+    ],
+    "image": {},
+    "rtr": true,
+    "runtime": null,
+    "reqs": [],
+    "arch": [
+      "aarch64"
+    ]
+  }
+}

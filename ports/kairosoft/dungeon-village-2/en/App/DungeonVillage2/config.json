@@ -1,0 +1,9 @@
+{
+  "package": "net.kairosoft.android.bouken2.port",
+  "label": "DungeonVillage2 EN",
+  "label.ch.lang": "冒险村物语2 英文版",
+  "icon": "icon.png",
+  "iconsel": "icon.png",
+  "launch": "launch.sh",
+  "description": "Dungeon Village 2 1.2.6 English (Unity 2018.4 IL2CPP) personal port"
+}

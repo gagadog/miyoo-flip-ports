@@ -1,0 +1,9 @@
+{
+  "package": "net.kairosoft.android.bouken2.port.cn",
+  "label": "DungeonVillage2CN",
+  "label.ch.lang": "冒险村物语2",
+  "icon": "icon.png",
+  "iconsel": "icon.png",
+  "launch": "launch.sh",
+  "description": "Dungeon Village 2 1.6.0 Chinese (Unity 2022.3 IL2CPP) personal port"
+}

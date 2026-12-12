@@ -1,0 +1,16 @@
+{
+  "package": "net.kairosoft.android.bouken2",
+  "apk": "game.apk",
+  "version_code": 26,
+  "version_name": "1.2.6",
+  "min_sdk": 19,
+  "target_sdk": 29,
+  "source": "apk",
+  "unity_version": "2018.4.11f1",
+  "meta_data": {
+    "unity.splash-mode": "2",
+    "unity.splash-enable": "true",
+    "unity.launch-fullscreen": "true",
+    "unityplayer.UnityActivity": "true"
+  }
+}

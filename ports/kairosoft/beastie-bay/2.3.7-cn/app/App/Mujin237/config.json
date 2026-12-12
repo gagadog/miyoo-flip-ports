@@ -1,0 +1,9 @@
+{
+  "package": "net.kairosoft.android.mujin_en.port",
+  "label": "Mujin237",
+  "label.ch.lang": "神秘岛",
+  "icon": "icon.png",
+  "iconsel": "icon.png",
+  "launch": "launch.sh",
+  "description": "Beastie Bay / Mujin 2.3.7 Chinese (Unity 2022.3 IL2CPP) personal port"
+}

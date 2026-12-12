@@ -1,0 +1,34 @@
+{
+  "version": 4,
+  "name": "DungeonVillage2.zip",
+  "items": [
+    "DungeonVillage2.sh",
+    "dungeonvillage2"
+  ],
+  "items_opt": [],
+  "attr": {
+    "title": "Dungeon Village 2",
+    "porter": [
+      "personal"
+    ],
+    "desc": "Dungeon Village 2 1.2.6 (Unity 2018.4 IL2CPP) on the Miyoo Flip through the Unity Android player host.",
+    "desc_md": null,
+    "inst": "Personal build. Uses the user's own Dungeon Village 2 APK; no game data is distributed.",
+    "inst_md": null,
+    "genres": [
+      "simulation",
+      "rpg"
+    ],
+    "image": null,
+    "rtr": false,
+    "exp": true,
+    "runtime": [],
+    "store": [],
+    "availability": "paid",
+    "reqs": [],
+    "arch": [
+      "aarch64"
+    ],
+    "min_glibc": ""
+  }
+}

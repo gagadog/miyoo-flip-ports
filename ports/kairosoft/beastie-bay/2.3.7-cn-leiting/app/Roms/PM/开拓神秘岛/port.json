@@ -1,0 +1,34 @@
+{
+  "version": 4,
+  "name": "开拓神秘岛.zip",
+  "items": [
+    "开拓神秘岛.sh",
+    "开拓神秘岛"
+  ],
+  "items_opt": [],
+  "attr": {
+    "title": "开拓神秘岛",
+    "porter": [
+      "personal"
+    ],
+    "desc": "开拓神秘岛 (Beastie Bay / Mujin) 2.3.7 Chinese, with the Kairosoft font assets replaced by a CJK font.",
+    "desc_md": null,
+    "inst": "Personal build. Uses the user's own APK; no game data is distributed.",
+    "inst_md": null,
+    "genres": [
+      "simulation",
+      "adventure"
+    ],
+    "image": null,
+    "rtr": false,
+    "exp": true,
+    "runtime": [],
+    "store": [],
+    "availability": "paid",
+    "reqs": [],
+    "arch": [
+      "aarch64"
+    ],
+    "min_glibc": ""
+  }
+}

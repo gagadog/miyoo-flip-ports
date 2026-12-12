@@ -1,0 +1,31 @@
+冒险村物语2 (Dungeon Village 2) 1.2.6
+Miyoo Flip 原厂系统个人移植版
+
+操作（默认：纯按键 + 鼠标）
+----
+左摇杆        鼠标光标
+X             鼠标左键（点击）
+十字键        方向键（上下左右）
+A             Enter（确定）
+B             Android 返回
+Menu/Guide    Android 返回
+Start+Select  强制退出（卡死时用）
+
+如果游戏不认键盘/鼠标（只吃触摸）：
+  把 App/DungeonVillage2/launch-touch.sh 覆盖成 launch.sh
+  （触摸模式：左摇杆=手指，A=点击，B/Menu=返回）。
+
+说明
+----
+- 1.2.6 没有中文，只有英文/日文；中文要 1.4.4 之后的版本。
+- 本包已去掉第三方“助手”SDK（com.unity.am / com.unity.cy），
+  game.apk 内不再包含 classes.dex。
+- 画面为 640x480 横屏。
+- 存档和设置在：
+  /mnt/sdcard/Android/data/net.kairosoft.android.bouken2/files/
+- 首次启动较慢，等“Starting app...”进度走完；之后会快一些。
+- New Game 画面最后一行（Adventurer Name 下面）是开始按钮的
+  位置，文字可能不显示，点那一行空白处即可开始游戏。
+- 文字输入（改镇名/人名）：本移植没有输入法，游戏会保留默认
+  名字并立即关闭输入框；不会卡死，可用 B/Menu 返回。
+- 启动器：/mnt/sdcard/Roms/PM/DungeonVillage2.sh

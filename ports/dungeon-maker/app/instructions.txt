@@ -1,0 +1,16 @@
+Dungeon Maker 1.11.32 (Miyoo Flip test port)
+============================================
+
+Keys
+  left stick    move the pointer
+  A             tap / confirm
+  B             Menu / Android back
+  Menu          Android back
+  Start+Select  hold both to force quit
+
+Notes
+  - 16:9 game on a 4:3 panel: the far left/right edges are slightly cropped.
+  - Google Play login / purchases are unavailable; the game continues offline.
+  - Autosave lives in arm64/data; delete it to reset.
+  - Log: run.log
+  - Personal test build; please support the official release.

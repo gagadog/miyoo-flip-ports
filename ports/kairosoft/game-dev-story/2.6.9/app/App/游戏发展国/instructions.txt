@@ -1,0 +1,17 @@
+游戏发展国 (Game Dev Story) 2.6.9 中文版
+Miyoo Flip 原厂系统个人移植
+
+操作
+----
+A             Enter（确定）
+X             在光标位置点击（触摸）
+左摇杆        移动光标
+十字键        方向键
+B / Menu      返回
+Start+Select  强制退出（卡死时用）
+
+说明
+----
+- 中文界面，字体已替换为 CJK 字体（发布包不含字体，请自备 OFL 授权的 Noto Sans CJK / 思源黑体）。
+- 存档在 /mnt/sdcard/Android/data/net.kairosoft.android.gamedev3en/files/
+- 启动器：/mnt/sdcard/Roms/PM/游戏发展国.sh

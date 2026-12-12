@@ -1,0 +1,11 @@
+{
+  "package": "net.kairosoft.android.mujin_en",
+  "apk": "game.apk",
+  "version_code": 1,
+  "version_name": "1.0",
+  "min_sdk": 21,
+  "target_sdk": 33,
+  "source": "apk",
+  "unity_version": "2021.3.11f1",
+  "meta_data": {}
+}

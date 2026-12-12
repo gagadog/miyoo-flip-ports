@@ -1,0 +1,11 @@
+{
+  "package": "com.leiting.gamedev3",
+  "apk": "game.apk",
+  "version_code": 209,
+  "version_name": "2.0.9",
+  "min_sdk": 19,
+  "target_sdk": 28,
+  "source": "apk",
+  "unity_version": "2018.4.13f1",
+  "meta_data": {}
+}

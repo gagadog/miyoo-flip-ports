@@ -1,0 +1,9 @@
+{
+  "package": "com.openpal3.my355",
+  "label": "仙剑奇侠传三",
+  "label.ch.lang": "仙剑奇侠传三",
+  "icon": "icon_pal3.png",
+  "iconsel": "icon_pal3.png",
+  "launch": "launch.sh",
+  "description": "Menu切换鼠标，B左键 A右键"
+}

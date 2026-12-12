@@ -1,0 +1,19 @@
+冒险村物语2 (Dungeon Village 2) 1.6.0 中文版
+Miyoo Flip 原厂系统个人移植
+
+操作
+----
+A             Enter（确定）
+十字键        方向键
+左摇杆        移动触摸光标
+X             在光标位置点击（触摸）
+B / Menu      Android 返回
+Start+Select  强制退出（卡死时用）
+
+说明
+----
+- 1.6.0 中文版，游戏内字体资源已替换为 CJK 字体（发布包不含字体，请自备 OFL 字体），中文显示正常。
+- 640×480 横屏全屏。
+- 存档和设置在 /mnt/sdcard/Android/data/net.kairosoft.android.bouken2/files_cn/
+- 首次启动较慢，等加载完成。
+- 启动器：/mnt/sdcard/Roms/PM/DungeonVillage2CN.sh

@@ -1,0 +1,6 @@
+[render]
+scene_scale_mode = "native"
+
+[game.pal3]
+# The directory containing PAL3.exe / basedata.cpk / scene/ / music/ / movie/.
+asset_path = "/mnt/SDCARD/App/PAL3/Sword and Fairy 3"

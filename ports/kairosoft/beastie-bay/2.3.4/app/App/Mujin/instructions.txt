@@ -1,0 +1,19 @@
+神秘岛 (Beastie Bay / Mujin)
+Miyoo Flip 原厂系统个人移植
+
+操作
+----
+左摇杆        触摸光标
+X / Y         光标处点击
+十字键        方向键
+A             Enter（确定）
+B             Android 返回
+Menu/Guide    Android 返回
+Start+Select  强制退出（卡死时用）
+
+说明
+----
+- 本包是 Unity 2021.3 IL2CPP 的 arm64 移植。
+- 首次启动较慢，等加载完成。
+- 存档和设置在 /mnt/sdcard/Android/data/net.kairosoft.android.mujin_en/files/
+- 启动器：/mnt/sdcard/Roms/PM/Mujin.sh

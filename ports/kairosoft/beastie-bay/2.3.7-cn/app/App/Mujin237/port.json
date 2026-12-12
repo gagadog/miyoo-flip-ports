@@ -1,0 +1,34 @@
+{
+  "version": 4,
+  "name": "Mujin237.zip",
+  "items": [
+    "Mujin237.sh",
+    "mujin237"
+  ],
+  "items_opt": [],
+  "attr": {
+    "title": "Beastie Bay / Mujin 2.3.7",
+    "porter": [
+      "personal"
+    ],
+    "desc": "Beastie Bay / Mujin 2.3.7 Chinese, fullscreen 640x480, with the Kairosoft font assets replaced by a CJK font.",
+    "desc_md": null,
+    "inst": "Personal build. Uses the user's own APK; no game data is distributed.",
+    "inst_md": null,
+    "genres": [
+      "simulation",
+      "adventure"
+    ],
+    "image": null,
+    "rtr": false,
+    "exp": true,
+    "runtime": [],
+    "store": [],
+    "availability": "paid",
+    "reqs": [],
+    "arch": [
+      "aarch64"
+    ],
+    "min_glibc": ""
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "package": "net.kairosoft.android.mujin_en",
+  "apk": "game.apk",
+  "version_code": 237,
+  "version_name": "2.3.7",
+  "min_sdk": 24,
+  "target_sdk": 34,
+  "source": "apk",
+  "unity_version": "2022.3.62f2",
+  "meta_data": {}
+}

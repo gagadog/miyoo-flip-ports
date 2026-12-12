@@ -1,0 +1,28 @@
+Elona Plus 2.335 Ports - r5 -> r6 patch
+=======================================
+
+For r5 installs.  New in r6:
+- Launcher: Render GPU / CPU (software) toggle.
+- Launcher: Auto resolution is back in the source build (640 -> 800 -> AUTO).
+- Select/Guide and Start are consumed by the overlay before the game sees
+  them: opening the virtual keyboard no longer triggers "set as target", and
+  Start only opens the plugin's system menu.
+- L3+R3 (hold ~0.7s) force-quit, in addition to Start+Select via gptokeyb.
+- The launcher writes render=0/1 to elona.cfg; launch.sh exports
+  ELONA_CPU_RENDER and the plugin applies it through elona_gpu_render_set(0).
+
+How to apply
+------------
+On the device:
+  sh apply.sh /storage/roms/ports/elona_plus
+
+Or copy these files over the installed elona_plus folder:
+  launch.sh
+  compat/bin/elona_launcher
+  compat/launcher_labels.bmp
+  lib/libSDL3.so, lib/libSDL3.so.0
+  compat/wayland/lib/libSDL3.so, lib/libSDL3.so.0
+  mods/radial/native/radial.so
+
+Then remove plugins/radial so the new plugin is copied on next start.
+No need to reinstall the 239 MB full package.

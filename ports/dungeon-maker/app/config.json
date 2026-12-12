@@ -1,0 +1,9 @@
+{
+  "package": "com.GameCoaster.DungeonMaker.port",
+  "label": "地牢制造者",
+  "label.ch.lang": "地牢制造者",
+  "icon": "icon.png",
+  "iconsel": "icon.png",
+  "launch": "launch.sh",
+  "description": "Dungeon Maker 1.11.32 (Unity 2021.3 IL2CPP) personal port"
+}

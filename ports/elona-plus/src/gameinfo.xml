@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./Elona Plus 2.335.sh</path>
+    <name>Elona Plus 2.335</name>
+    <desc>Elona Plus 2.335 - a free roguelike RPG. Explore, fight, trade, farm, cook, fish and build a life in the world of Irva.</desc>
+    <releasedate>20231231T000000</releasedate>
+    <developer>Noa / Elona Plus contributors</developer>
+    <publisher>Elona Plus community port</publisher>
+    <genre>RPG</genre>
+    <image>./elona_plus/cover.png</image>
+  </game>
+</gameList>

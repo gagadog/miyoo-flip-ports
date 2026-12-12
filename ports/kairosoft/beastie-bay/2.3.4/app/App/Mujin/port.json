@@ -1,0 +1,34 @@
+{
+  "version": 4,
+  "name": "Mujin.zip",
+  "items": [
+    "Mujin.sh",
+    "mujin"
+  ],
+  "items_opt": [],
+  "attr": {
+    "title": "Beastie Bay / Mujin",
+    "porter": [
+      "personal"
+    ],
+    "desc": "Beastie Bay / Mujin (Unity 2021.3 IL2CPP) on the Miyoo Flip through the Unity Android player host.",
+    "desc_md": null,
+    "inst": "Personal build. Uses the user's own APK; no game data is distributed.",
+    "inst_md": null,
+    "genres": [
+      "simulation",
+      "adventure"
+    ],
+    "image": null,
+    "rtr": false,
+    "exp": true,
+    "runtime": [],
+    "store": [],
+    "availability": "paid",
+    "reqs": [],
+    "arch": [
+      "aarch64"
+    ],
+    "min_glibc": ""
+  }
+}

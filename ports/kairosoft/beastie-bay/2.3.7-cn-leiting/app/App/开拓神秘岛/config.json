@@ -1,0 +1,9 @@
+{
+  "package": "net.kairosoft.android.mujin_en.port",
+  "label": "开拓神秘岛",
+  "label.ch.lang": "开拓神秘岛",
+  "icon": "icon.png",
+  "iconsel": "icon.png",
+  "launch": "launch.sh",
+  "description": "开拓神秘岛 (Beastie Bay / Mujin) 2.3.7 Chinese personal port"
+}
