@@ -14,8 +14,14 @@ function Add-Common($dir) {
   Copy-Item (Join-Path $root 'LICENSE') $dir -Force
   Copy-Item (Join-Path $root 'LICENSE-DOCS.md') $dir -Force
   Copy-Item (Join-Path $root 'NOTICE.md') $dir -Force
+  Copy-Item (Join-Path $root 'README.md') $dir -Force
+  Copy-Item (Join-Path $root 'README.en.md') $dir -Force
   Copy-Item (Join-Path $root 'docs\BYO-FILES.md') $dir -Force
+  Copy-Item (Join-Path $root 'docs\BYO-FILES.en.md') $dir -Force
   Copy-Item (Join-Path $root 'docs\LEGAL.md') $dir -Force
+  Copy-Item (Join-Path $root 'docs\LEGAL.en.md') $dir -Force
+  Copy-Item (Join-Path $root 'docs\UA-HOST.md') $dir -Force
+  Copy-Item (Join-Path $root 'docs\UA-HOST.en.md') $dir -Force
 }
 
 function New-Zip($name, $stage) {
