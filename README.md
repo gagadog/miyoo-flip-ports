@@ -23,6 +23,9 @@
 
 > 仓库目前是 **私有** 的：上面的 release 链接要先登录有权限的 GitHub 账号才能打开；
 > 审核通过改为 public 后即可公开访问。
+>
+> 完整清单见 [docs/RELEASE-LIST.md](docs/RELEASE-LIST.md)，
+> 公开前检查项见 [docs/PUBLISH-CHECKLIST.md](docs/PUBLISH-CHECKLIST.md)。
 
 ## 发布包里有什么 / 没有什么
 

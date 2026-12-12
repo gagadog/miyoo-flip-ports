@@ -10,7 +10,7 @@
 | SDL2 / SDL3 | 显示、输入、音频 | zlib license，<https://www.libsdl.org/> | **否**（源码中只有调用） |
 | Il2CppDumper | 分析 IL2CPP 符号（仅开发时） | 上游项目许可 | **否** |
 | UnityPy | 检查/修改 Unity 资源（仅开发时） | MIT，上游项目 | **否** |
-| stb_image_write / stb_truetype | 早期截图/字体实验头文件 | public domain / MIT | **否** |
+| stb_image_write / stb_truetype | 截图/字体实验头文件 | public domain / MIT | **是**，仅 `ports/kairosoft/shim/` |
 | OpenPAL3 | 仙剑三开源重制 | GPL-3.0，<https://github.com/dontpanic92/OpenPAL3> | 仅 `ports/pal3` 下的移植脚本，GPL-3.0 |
 
 ## 游戏与商标
