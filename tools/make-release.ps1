@@ -61,31 +61,43 @@ Dungeon Maker 1.11.32 — 移植外壳 v0.1.0
 '@
 New-Zip "dungeon-maker-skeleton-v0.1.0.zip" $s
 
-# ---------------- Dungeon Squad (notes) ----------------
+# ---------------- Dungeon Squad ----------------
 $g = 'dungeon-squad'; $s = Join-Path $stageRoot $g
 New-Item -ItemType Directory -Force -Path $s | Out-Null
 Copy-Item (Join-Path $root 'ports\dungeon-squad') (Join-Path $s 'dungeon-squad') -Recurse -Force
 Copy-Item (Join-Path $root 'docs\ports\dungeon-squad.md') (Join-Path $s 'DUNGEON-SQUAD-NOTES.md') -Force
 Add-Common $s
 Write-Readme $s @'
-Dungeon Squad 1.08.12 — 排错记录 v0.1.0
+Dungeon Squad 1.08.12 — 移植外壳 v0.1.0
 ========================================
 
-状态：未完成。过场后主界面黑屏。这个包是排错脚本和结论，不是可玩的移植。
+状态：可玩。包含启动脚本、退出守护、补丁/重打包脚本，以及完整的排错记录。
 
-你需要自备：
-  - Dungeon Squad 1.08.12 APK（com.GameCoaster.DungeonSquad，Unity 2021.3.45f1）
-    https://play.google.com/store/apps/details?id=com.GameCoaster.DungeonSquad
-  - ua_host64（portmaster-unity 上游）
-  包里不包含 APK、assets、lib 或任何游戏数据。
+你需要自备（购买正版后从自己的副本导出）：
+  1. Dungeon Squad 1.08.12 APK
+     包名 com.GameCoaster.DungeonSquad
+     Unity 2021.3.45f1 / IL2CPP / arm64-v8a
+     购买：https://play.google.com/store/apps/details?id=com.GameCoaster.DungeonSquad
+  2. ua_host64（portmaster-unity 上游，MIT，不在本包）
+     https://github.com/wild1walker/portmaster-unity
+  3. 自己的图标
 
-已经解决：Addressables 路径、Play Billing 空引用、16:9 渲染。
-仍未解决：过场后黑屏（GL trace 显示只 blit 了一个全屏三角）。
-详见 DUNGEON-SQUAD-NOTES.md。
+安装要点：
+  - App/DungeonSquad/arm64/ 下放 ua_host64、game.apk、android_package.json、lib/、assets/
+  - android_package.json 的 version_name 必须是 1.08.12，source=apk
+  - APK 按 store 方式重打包；保留完整 APK 中央目录
+  - 用 scripts/ 里的 catalog 补丁把 Addressables 路径改成 file://
+  - chmod +x launch.sh
+
+操作：左摇杆光标，A/X 点击，B/Menu 返回，Start+Select 强退。
+日志：App/DungeonSquad/run.log
+
+包里不包含 APK、assets、lib 或任何游戏数据。
+早期黑屏问题的排错过程见 DUNGEON-SQUAD-NOTES.md（已解决，保留参考）。
 
 许可：脚本 MIT；文档 CC BY-NC 4.0；游戏与商标归 GameCoaster。
 '@
-New-Zip "dungeon-squad-notes-v0.1.0.zip" $s
+New-Zip "dungeon-squad-skeleton-v0.1.0.zip" $s
 
 # ---------------- Kairosoft: three games ----------------
 function New-Kairosoft($id, $title, $gameDir, $byoLines, $extraNote) {
@@ -138,7 +150,7 @@ New-Kairosoft 'game-dev-story' 'Game Dev Story' 'game-dev-story' @'
     https://play.google.com/store/apps/details?id=com.leiting.gamedev3
   - 或 2.6.9 / 2.7.2（net.kairosoft.android.gamedev3en，Unity 2022.3.62f2）
     https://play.google.com/store/apps/details?id=net.kairosoft.android.gamedev3en
-'@ '提示：2.7.2 与 2.6.9 的 bundle 布局不同，脚本不能混用。'
+'@ '提示：Game Dev Story 部分 UI/文字可能缺失或排版异常（2.0.9 CN / 2.6.9 / 2.7.2 表现不同）；功能可玩，但不保证完全一致。'
 
 New-Kairosoft 'beastie-bay' 'Beastie Bay / 开拓神秘岛' 'beastie-bay' @'
   - Beastie Bay 2.3.4 EN（net.kairosoft.android.mujin_en，Unity 2021.3.11f1）

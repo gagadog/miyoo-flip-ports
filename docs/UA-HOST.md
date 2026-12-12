@@ -1,5 +1,7 @@
 # ua_host64 的来源与构建
 
+[中文](UA-HOST.md) | [English](UA-HOST.en.md)
+
 `ua_host64` **不是本仓库的作品**，也不随本仓库或 Release 分发。
 它是 [wild1walker/portmaster-unity](https://github.com/wild1walker/portmaster-unity)
 的 aarch64 构建（MIT）。这里只记录来源、构建方法和版本对应关系。

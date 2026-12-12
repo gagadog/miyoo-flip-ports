@@ -1,5 +1,7 @@
 # Miyoo Flip 游戏移植集 · 思路 / 脚本 / 发布
 
+[中文](README.md) | [English](README.en.md)
+
 把近期在 **Miyoo Flip（RK3566，640×480，原厂系统）** 上做的游戏移植整理到一起：
 移植笔记、构建与补丁脚本、启动外壳、可直接下载的“无游戏文件”发布包。
 
@@ -9,23 +11,23 @@
 
 ## 移植一览：源码 → 发布
 
+**除 bit Dungeon II（仅可行性研究）外，其余移植均可玩。**
+其中 **Game Dev Story 仍有部分 UI/文字问题**，其他（含 Dungeon Squad）正常。
+
 | 游戏 | 版本 / 引擎 | 状态 | 源码 | 发布包（不含游戏） | 需要自备 |
 |---|---|---|---|---|---|
 | **Dungeon Maker** 地牢制造者 | 1.11.32 · Unity 2021.3 IL2CPP | ✅ 可玩 | [`ports/dungeon-maker`](ports/dungeon-maker) | [dungeon-maker-v0.1.0](https://github.com/gagadog/miyoo-flip-ports/releases/tag/dungeon-maker-v0.1.0) · [zip](https://github.com/gagadog/miyoo-flip-ports/releases/download/dungeon-maker-v0.1.0/dungeon-maker-skeleton-v0.1.0.zip) | 正版 APK + `ua_host64` |
-| **Dungeon Squad** 地牢小队 | 1.08.12 · Unity 2021.3 IL2CPP | ⚠️ 未完成（过场后黑屏） | [`ports/dungeon-squad`](ports/dungeon-squad) | [dungeon-squad-v0.1.0-notes](https://github.com/gagadog/miyoo-flip-ports/releases/tag/dungeon-squad-v0.1.0-notes) · [zip](https://github.com/gagadog/miyoo-flip-ports/releases/download/dungeon-squad-v0.1.0-notes/dungeon-squad-notes-v0.1.0.zip) | 正版 APK + `ua_host64` |
-| **Dungeon Village 2** 冒险村物语2 | 1.2.6 EN / 1.6.0 CN · Unity 2018.4 / 2022.3 | ✅ 可玩 | [`ports/kairosoft/dungeon-village-2`](ports/kairosoft/dungeon-village-2) | [dungeon-village-2-v0.1.0](https://github.com/gagadog/miyoo-flip-ports/releases/tag/dungeon-village-2-v0.1.0) · [zip](https://github.com/gagadog/miyoo-flip-ports/releases/download/dungeon-village-2-v0.1.0/dungeon-village-2-skeleton-v0.1.0.zip) | 正版 APK |
-| **Game Dev Story** 游戏发展国 | 2.0.9 CN / 2.6.9 / 2.7.2 · Unity 2018.4 / 2022.3 | ✅ 可玩 | [`ports/kairosoft/game-dev-story`](ports/kairosoft/game-dev-story) | [game-dev-story-v0.1.0](https://github.com/gagadog/miyoo-flip-ports/releases/tag/game-dev-story-v0.1.0) · [zip](https://github.com/gagadog/miyoo-flip-ports/releases/download/game-dev-story-v0.1.0/game-dev-story-skeleton-v0.1.0.zip) | 正版 APK |
-| **Beastie Bay / 开拓神秘岛** | 2.3.4 EN / 2.3.7 CN · Unity 2021.3 / 2022.3 | ✅ 可玩 | [`ports/kairosoft/beastie-bay`](ports/kairosoft/beastie-bay) | [beastie-bay-v0.1.0](https://github.com/gagadog/miyoo-flip-ports/releases/tag/beastie-bay-v0.1.0) · [zip](https://github.com/gagadog/miyoo-flip-ports/releases/download/beastie-bay-v0.1.0/beastie-bay-skeleton-v0.1.0.zip) | 正版 APK |
-| **WorldBox** 世界盒子 | 0.51.4 · Unity 2022.3 Mono | ✅ 可玩（部分 UI 待修） | [`ports/worldbox`](ports/worldbox) | [worldbox-v0.1.0](https://github.com/gagadog/miyoo-flip-ports/releases/tag/worldbox-v0.1.0) · [zip](https://github.com/gagadog/miyoo-flip-ports/releases/download/worldbox-v0.1.0/worldbox-skeleton-v0.1.0.zip) | 正版 APK + `ua_host64` |
+| **Dungeon Squad** 地牢小队 | 1.08.12 · Unity 2021.3 IL2CPP | ✅ 可玩 | [`ports/dungeon-squad`](ports/dungeon-squad) | [dungeon-squad-v0.1.0](https://github.com/gagadog/miyoo-flip-ports/releases/tag/dungeon-squad-v0.1.0) · [zip](https://github.com/gagadog/miyoo-flip-ports/releases/download/dungeon-squad-v0.1.0/dungeon-squad-skeleton-v0.1.0.zip) | 正版 APK + `ua_host64` |
+| **Dungeon Village 2** 冒险村物语2 | 1.2.6 EN / 1.6.0 CN · Unity 2018.4 / 2022.3 | ✅ 可玩 | [`ports/kairosoft/dungeon-village-2`](ports/kairosoft/dungeon-village-2) | [dungeon-village-2-v0.1.0](https://github.com/gagadog/miyoo-flip-ports/releases/tag/dungeon-village-2-v0.1.0) · [zip](https://github.com/gagadog/miyoo-flip-ports/releases/download/dungeon-village-2-v0.1.0/dungeon-village-2-skeleton-v0.1.0.zip) | 正版 APK + `ua_host64` + CJK 字体 |
+| **Game Dev Story** 游戏发展国 | 2.0.9 CN / 2.6.9 / 2.7.2 · Unity 2018.4 / 2022.3 | ✅ 可玩（部分 UI/文字有问题） | [`ports/kairosoft/game-dev-story`](ports/kairosoft/game-dev-story) | [game-dev-story-v0.1.0](https://github.com/gagadog/miyoo-flip-ports/releases/tag/game-dev-story-v0.1.0) · [zip](https://github.com/gagadog/miyoo-flip-ports/releases/download/game-dev-story-v0.1.0/game-dev-story-skeleton-v0.1.0.zip) | 正版 APK + `ua_host64` + CJK 字体 |
+| **Beastie Bay / 开拓神秘岛** | 2.3.4 EN / 2.3.7 CN · Unity 2021.3 / 2022.3 | ✅ 可玩 | [`ports/kairosoft/beastie-bay`](ports/kairosoft/beastie-bay) | [beastie-bay-v0.1.0](https://github.com/gagadog/miyoo-flip-ports/releases/tag/beastie-bay-v0.1.0) · [zip](https://github.com/gagadog/miyoo-flip-ports/releases/download/beastie-bay-v0.1.0/beastie-bay-skeleton-v0.1.0.zip) | 正版 APK + `ua_host64` + CJK 字体 |
+| **WorldBox** 世界盒子 | 0.51.4 · Unity 2022.3 Mono | ✅ 可玩 | [`ports/worldbox`](ports/worldbox) | [worldbox-v0.1.0](https://github.com/gagadog/miyoo-flip-ports/releases/tag/worldbox-v0.1.0) · [zip](https://github.com/gagadog/miyoo-flip-ports/releases/download/worldbox-v0.1.0/worldbox-skeleton-v0.1.0.zip) | 正版 Mono APK + `ua_host64` |
 | **Elona+** | 2.335 · SDL3 | ✅ 可玩 | [`ports/elona-plus`](ports/elona-plus) | [elona-plus-v0.1.0](https://github.com/gagadog/miyoo-flip-ports/releases/tag/elona-plus-v0.1.0) · [zip](https://github.com/gagadog/miyoo-flip-ports/releases/download/elona-plus-v0.1.0/elona-plus-skeleton-v0.1.0.zip) | Elona+ 2.335（免费软件） |
-| **仙剑奇侠传三** | OpenPAL3 · Rust / Vulkan | 🚧 移植进行中 | [`ports/pal3`](ports/pal3) | [pal3-v0.1.0](https://github.com/gagadog/miyoo-flip-ports/releases/tag/pal3-v0.1.0) · [zip](https://github.com/gagadog/miyoo-flip-ports/releases/download/pal3-v0.1.0/pal3-skeleton-v0.1.0.zip) | 正版 PAL3 数据 + Rust 工具链 |
+| **仙剑奇侠传三** | OpenPAL3 · Rust / Vulkan | ✅ 可玩（持续完善） | [`ports/pal3`](ports/pal3) | [pal3-v0.1.0](https://github.com/gagadog/miyoo-flip-ports/releases/tag/pal3-v0.1.0) · [zip](https://github.com/gagadog/miyoo-flip-ports/releases/download/pal3-v0.1.0/pal3-skeleton-v0.1.0.zip) | 正版 PAL3 数据 + Rust 工具链 |
 | **bit Dungeon II** 比特地牢2 | 3.56 · Adobe AIR | 🧪 可行性研究（暂不可移植） | [`ports/bit-dungeon-2`](ports/bit-dungeon-2) | [bit-dungeon-2-v0.1.0-notes](https://github.com/gagadog/miyoo-flip-ports/releases/tag/bit-dungeon-2-v0.1.0-notes) · [zip](https://github.com/gagadog/miyoo-flip-ports/releases/download/bit-dungeon-2-v0.1.0-notes/bit-dungeon-2-notes-v0.1.0.zip) | Steam / Android 正版（仅研究） |
 
-> 仓库目前是 **私有** 的：上面的 release 链接要先登录有权限的 GitHub 账号才能打开；
-> 审核通过改为 public 后即可公开访问。
->
-> 完整清单见 [docs/RELEASE-LIST.md](docs/RELEASE-LIST.md)，
-> 公开前检查项见 [docs/PUBLISH-CHECKLIST.md](docs/PUBLISH-CHECKLIST.md)。
+> 完整清单见 [docs/RELEASE-LIST.md](docs/RELEASE-LIST.md)。
+> 详细移植笔记目前以中文为主，英文总览见 [README.en.md](README.en.md)。
 
 ## 发布包里有什么 / 没有什么
 
@@ -76,7 +78,7 @@ miyoo-flip-ports/
 │  └─ ports/                  # 每个移植的详细记录
 ├─ ports/
 │  ├─ dungeon-maker/          # 脚本 + 启动外壳（无游戏）
-│  ├─ dungeon-squad/          # 未完成，保留排错脚本
+│  ├─ dungeon-squad/          # 可玩，保留完整排错记录
 │  ├─ kairosoft/              # DV2 / Game Dev Story / Beastie Bay
 │  ├─ worldbox/
 │  ├─ elona-plus/

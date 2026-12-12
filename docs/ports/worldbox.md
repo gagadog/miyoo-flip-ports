@@ -1,7 +1,7 @@
 # WorldBox 0.51.4 → Miyoo Flip (RK3566 / Knulli) 移植可行性报告
 
 - 日期：2026-12-07
-- 状态：**桌面侧准备完成，等待设备连接做上机验证**
+- 状态：**可玩**（部分 UI / 长时稳定性仍在观察）
 - 目标机：Miyoo Flip，RK3566（4×Cortex-A55），Mali-G52 2EE，640×480，双摇杆、无触屏，Knulli/ROCKNIX（aarch64）
 
 ---
