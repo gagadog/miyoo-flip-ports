@@ -1,6 +1,6 @@
 #!/bin/bash
 set -e
-SDK="${MIYOO_SDK:-/mnt/d/wendang/默认项目/miyoo-sdk/sdk}"
+SDK="${MIYOO_SDK:-$HOME/miyoo-sdk/sdk}"
 LIB="$SDK/miyoo355_sdk_release/staging/usr/lib"
 NM="$SDK/aarch64-rk3566/bin/aarch64-buildroot-linux-gnu-nm"
 RE="$SDK/aarch64-rk3566/bin/aarch64-buildroot-linux-gnu-readelf"
