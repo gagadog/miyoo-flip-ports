@@ -242,7 +242,7 @@ fb0 640x480 clear=-  draws 1  verts 3
 - 屏幕全黑，说明这个 **最终 blit 采样到的内容不对**，或者它被某个全屏黑
   覆盖层挡住。
 - 禁用宿主 GL 优化（`UA_GL_MEMO/RENAME/SAMECLEAR/DSINVAL/SPEC=0`）、
-  `UA_DISPLAY_SRGB=1`、`UA_EGL_PBUFFER=1`、换 7.7 MB 的 PortMaster 上游
+  `UA_DISPLAY_SRGB=1`、`UA_EGL_PBUFFER=1`、换 7.7 MB 的 portmaster-unity 上游
   host、换 1.08.8 —— 全部一样黑。
 
 ### 6.5 结论

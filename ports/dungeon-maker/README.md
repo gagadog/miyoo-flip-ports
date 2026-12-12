@@ -25,7 +25,7 @@ ports/dungeon-maker/
 | 文件 | 说明 |
 |---|---|
 | `game.apk` | 你购买的正版 **Dungeon Maker 1.11.32**（`com.GameCoaster.DungeonMaker`，Unity 2021.3.45f2，arm64-v8a） |
-| `ua_host64` | PortMaster 上游的 Unity Android host，**不在本仓库** |
+| `ua_host64` | [portmaster-unity](https://github.com/wild1walker/portmaster-unity)（MIT）的 Unity Android host，**不在本仓库**；构建见 [docs/UA-HOST.md](../../docs/UA-HOST.md) |
 | 图标 | 自己制作，不要用游戏原图 |
 
 ## 组装

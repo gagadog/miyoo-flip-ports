@@ -44,7 +44,7 @@
 | 游戏资源 | `assets/bin/Data/*`、`data.unity3d`、Addressables bundle、贴图、字体、音频 |
 | 引擎 / 原生库 | `libil2cpp.so`、`libunity.so`、`libmain.so`、`libmonosgen-2.0.so`、`libCore.so` |
 | 反编译产物 | Il2CppDumper 输出的 `.cs`、`dump.cs`、`global-metadata.dat` |
-| 第三方运行时 | `ua_host64`（PortMaster 生态）、Adobe AIR 运行时、Il2CppDumper 二进制 |
+| 第三方运行时 | `ua_host64`（[portmaster-unity](https://github.com/wild1walker/portmaster-unity)，MIT）、Adobe AIR 运行时、Il2CppDumper 二进制 |
 | 游戏图标 / 截图 | 任何来自游戏的 `icon.png`、`*.ppm`、`*.png` |
 
 ## 安装一个移植（通用流程）
@@ -53,6 +53,8 @@
    原厂系统放 `/mnt/SDCARD/App/<Game>/`；Ports 系统放 `/roms/ports/` 等。
 2. **自己购买正版**，从官方渠道取得 APK / 游戏数据。
 3. 按发布包里的 `README-必读.txt`，把 APK 和 `ua_host64` 放到指定位置。
+   `ua_host64` 的来源与构建见 [docs/UA-HOST.md](docs/UA-HOST.md)
+   （上游 [wild1walker/portmaster-unity](https://github.com/wild1walker/portmaster-unity)，MIT）。
 4. 在设备上补执行权限（exFAT 不保留权限）：
 
    ```sh
@@ -70,6 +72,7 @@ miyoo-flip-ports/
 │  ├─ LEGAL.md                # 版权边界与下架流程
 │  ├─ BYO-FILES.md            # 每个游戏要自备什么、去哪买
 │  ├─ TOOLCHAIN.md            # 交叉编译 / 调试工具
+│  ├─ UA-HOST.md              # ua_host64 来源（portmaster-unity, MIT）与构建
 │  └─ ports/                  # 每个移植的详细记录
 ├─ ports/
 │  ├─ dungeon-maker/          # 脚本 + 启动外壳（无游戏）
@@ -108,7 +111,7 @@ miyoo-flip-ports/
 
 - Miyoo Flip SDK 的 `aarch64-buildroot-linux-gnu-gcc`（glibc 2.35 左右）
 - 静态链接小工具（hotkey）避免依赖设备库
-- Unity 包用 `ua_host64` 跑，不要试图把 APK 的 bionic `.so` 直接当 glibc 用
+- Unity 包用 [`ua_host64`](docs/UA-HOST.md) 跑，不要试图把 APK 的 bionic `.so` 直接当 glibc 用
 
 ## 许可
 

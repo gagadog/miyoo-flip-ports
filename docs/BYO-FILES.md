@@ -10,7 +10,7 @@
 
 | 依赖 | 用途 | 获取 |
 |---|---|---|
-| `ua_host64` | 跑 Unity Android 游戏的 ARM64 Linux host（Dungeon Maker / Dungeon Squad / WorldBox / Kairosoft 系列） | PortMaster 上游：<https://github.com/PortsMaster/PortMaster-New>（按其许可证使用；本仓库不附带） |
+| `ua_host64` | 跑 Unity Android 游戏的 ARM64 Linux host（Dungeon Maker / Dungeon Squad / WorldBox / Kairosoft 系列） | [wild1walker/portmaster-unity](https://github.com/wild1walker/portmaster-unity)（MIT，Copyright (c) 2026 wild1walker）；自行构建，见 [UA-HOST.md](UA-HOST.md)；本仓库不附带 |
 | Miyoo Flip SDK / aarch64 gcc | 交叉编译 `hotkey` 等小工具 | 设备 SDK / Buildroot 2022.11.3；见 [TOOLCHAIN.md](TOOLCHAIN.md) |
 | PortMaster 手柄映射 | `gamecontrollerdb.txt` 等 | 设备上的 PortMaster 安装目录 |
 | Python 3 | 跑 `*.py` 构建脚本 | 电脑端 |

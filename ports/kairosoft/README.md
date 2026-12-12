@@ -34,7 +34,7 @@ ports/kairosoft/
 | 需要 | 说明 |
 |---|---|
 | 正版 APK | 版本/包名见 [BYO-FILES.md](../../docs/BYO-FILES.md) |
-| `ua_host64` | PortMaster 上游 |
+| `ua_host64` | [portmaster-unity](https://github.com/wild1walker/portmaster-unity) 上游（MIT），构建见 [docs/UA-HOST.md](../../docs/UA-HOST.md) |
 | CJK 字体 | **用你有权使用的字体**（推荐 OFL 的 Noto Sans CJK / 思源黑体）；脚本里的 `simhei.ttf` 只是占位名 |
 | 图标 | 自己制作 |
 

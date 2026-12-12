@@ -33,13 +33,15 @@ bash ports/pal3/my355/build-yaobow.sh
 ## 2. 运行 Unity APK
 
 Unity Android 游戏不能在 glibc 上直接跑 bionic 的 `.so`。本仓库的几条移植都用
-PortMaster 生态的 `ua_host64`：
+portmaster-unity 的 [`ua_host64`](https://github.com/wild1walker/portmaster-unity)：
 
 - 由它加载 APK 里的 `libmain.so` / `libunity.so` / `libil2cpp.so`
 - 通过 `android_package.json` 决定脚本后端、版本、资源路径
 - 通过 `UA_*` 环境变量做输入/显示适配
 
-`ua_host64` **不在本仓库**，请从 PortMaster 上游获取并遵守其许可。
+`ua_host64` **不在本仓库**，请从
+[portmaster-unity 上游](https://github.com/wild1walker/portmaster-unity) 获取并遵守其
+MIT 许可；构建方法和版本校验见 [UA-HOST.md](UA-HOST.md)。
 
 ## 3. 分析工具（自行安装，不随仓库分发）
 

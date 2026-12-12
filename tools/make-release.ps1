@@ -43,8 +43,8 @@ Dungeon Maker 1.11.32 — 移植外壳 v0.1.0
      包名 com.GameCoaster.DungeonMaker
      Unity 2021.3.45f2 / IL2CPP / arm64-v8a
      购买：https://play.google.com/store/apps/details?id=com.GameCoaster.DungeonMaker
-  2. ua_host64（PortMaster 上游的 Unity Android host，不在本包）
-     https://github.com/PortsMaster/PortMaster-New
+  2. ua_host64（portmaster-unity 上游的 Unity Android host，不在本包）
+     https://github.com/wild1walker/portmaster-unity
   3. 自己的图标（不要用游戏原图）
 
 安装要点：
@@ -76,7 +76,7 @@ Dungeon Squad 1.08.12 — 排错记录 v0.1.0
 你需要自备：
   - Dungeon Squad 1.08.12 APK（com.GameCoaster.DungeonSquad，Unity 2021.3.45f1）
     https://play.google.com/store/apps/details?id=com.GameCoaster.DungeonSquad
-  - ua_host64（PortMaster 上游）
+  - ua_host64（portmaster-unity 上游）
   包里不包含 APK、assets、lib 或任何游戏数据。
 
 已经解决：Addressables 路径、Play Billing 空引用、16:9 渲染。
@@ -106,8 +106,8 @@ $title — 移植外壳 v0.1.0
 
 你需要自备（购买正版后从你自己的副本导出）：
 $byoLines
-  - ua_host64（PortMaster 上游的 Unity Android host，不在本包）
-    https://github.com/PortsMaster/PortMaster-New
+  - ua_host64（portmaster-unity 上游的 Unity Android host，不在本包）
+    https://github.com/wild1walker/portmaster-unity
   - 一个你有权使用的 CJK 字体（推荐 OFL 的 Noto Sans CJK / 思源黑体）；
     发布包不含字体，脚本里的 simhei.ttf 只是占位名
   - 自己的图标
@@ -163,8 +163,8 @@ WorldBox 0.51.4 — 移植外壳 v0.1.0
      Unity 2022.3.62f3
      https://play.google.com/store/apps/details?id=com.mkarpenko.worldbox
      https://store.steampowered.com/app/1206560/
-  2. ua_host64（PortMaster 上游）
-     https://github.com/PortsMaster/PortMaster-New
+  2. ua_host64（portmaster-unity 上游）
+     https://github.com/wild1walker/portmaster-unity
   3. 自己的图标
 
 安装要点：

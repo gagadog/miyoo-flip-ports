@@ -6,7 +6,7 @@
 
 | 名称 | 用途 | 许可 / 来源 | 是否随仓库分发 |
 |---|---|---|---|
-| PortMaster `ua_host64` | Unity Android 游戏在 ARM64 Linux 上运行 | PortMaster 上游，见 <https://github.com/PortsMaster/PortMaster-New> | **否**，需自行获取 |
+| `ua_host64`（portmaster-unity） | Unity Android 游戏在 ARM64 Linux 上运行 | **MIT**，Copyright (c) 2026 wild1walker，<https://github.com/wild1walker/portmaster-unity> | **否**，需自行构建/获取 |
 | SDL2 / SDL3 | 显示、输入、音频 | zlib license，<https://www.libsdl.org/> | **否**（源码中只有调用） |
 | Il2CppDumper | 分析 IL2CPP 符号（仅开发时） | 上游项目许可 | **否** |
 | UnityPy | 检查/修改 Unity 资源（仅开发时） | MIT，上游项目 | **否** |
